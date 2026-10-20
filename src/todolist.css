@@ -52,13 +52,17 @@
     flex-grow: 1;
 }
 .todo__button--edit,
-.todo__button--delete {
+.todo__button--delete,
+.todo__button--pin {
     font-size: 0.8rem;
     padding: 6px;
 }
 .todo__item--complete .todo__label {
     color: #999;
     text-decoration: line-through;
+}
+.todo__button--all_delete {
+    color: #000;
 }
 
 /* .todo__item--complete 밑에 .todo__label을 흐리게, 취소선하자
