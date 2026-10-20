@@ -39,7 +39,6 @@ export default function TodoItem({ todo, toggleTodo, deleteTodo, editTodo }) {
                     autoFocus
                 />
             }
-
             <Button className='todo__button todo__button--edit'
                 onClick={handleEditText}>{!isEditing ? "✏️" : "💾"}</Button>
             <Button
