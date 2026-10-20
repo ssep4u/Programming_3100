@@ -7,6 +7,7 @@ import TodoHeader from './components/TodoHeader.jsx'
 import TodoAdder from './components/TodoAdder.jsx'
 // import TodoItem from './components/TodoItem.jsx'
 import TodoList from './components/TodoList.jsx'
+import Weather from './components/Weather.jsx'
 
 class Todo {
     constructor(text) {
@@ -32,10 +33,9 @@ function TodoListApp() {
 
     const addTodo = (text) => setTodos((todos) => [
         //이전 todos 복사하자
-        ...todos,
+        new Todo(text),...todos
         //newTodo 만들자
         //이전 todos에 추가하자
-        new Todo(text)
     ]);
     // const addTodo = (text) => setTodos((todos) => [...todos, new Todo(text)]
     const toggleTodo = (id) => {
@@ -62,6 +62,7 @@ function TodoListApp() {
     }
     return (
         <div className="todo">
+            <Weather/>
             <TodoHeader />
             <TodoAdder addTodo={addTodo} />
             <TodoList todos={todos} toggleTodo={toggleTodo} deleteTodo={deleteTodo} editTodo={editTodo} />
